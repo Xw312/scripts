@@ -2,16 +2,26 @@
   "id": "xunlei.subtitle",
   "name": "迅雷看看字幕",
   "title": "迅雷看看字幕",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "基于迅雷看看接口的字幕搜索，按片名搜索",
   "author": "Xw312",
-  "resources": ["subtitles"],
+  "type": "subtitle",
+  "resources": ["subtitles", "subtitle"],
+  "provides": ["subtitle", "subtitles"],
+  "capabilities": ["subtitle", "subtitles"],
   "types": ["movie", "series"],
   "catalogs": [],
   "idPrefixes": ["tt"],
   "behaviorHints": { "configurable": false },
+  "script": "https://cdn.jsdelivr.net/gh/Xw312/scripts@main/xunlei-subtitle.js",
+  "main": "https://cdn.jsdelivr.net/gh/Xw312/scripts@main/xunlei-subtitle.js",
+  "entry": "https://cdn.jsdelivr.net/gh/Xw312/scripts@main/xunlei-subtitle.js",
   "searchUrl": "https://api-shoulei-ssl.xunlei.com/oracle/subtitle?name={query}",
   "subtitleSearchUrl": "https://api-shoulei-ssl.xunlei.com/oracle/subtitle?name={query}",
   "apiBase": "https://api-shoulei-ssl.xunlei.com/oracle/subtitle",
-  "endpoint": "https://api-shoulei-ssl.xunlei.com/oracle/subtitle?name={title}"
+  "endpoint": "https://api-shoulei-ssl.xunlei.com/oracle/subtitle?name={title}",
+  "endpoints": {
+    "subtitles": "https://api-shoulei-ssl.xunlei.com/oracle/subtitle?name={query}",
+    "search": "https://api-shoulei-ssl.xunlei.com/oracle/subtitle?name={query}"
+  }
 }
